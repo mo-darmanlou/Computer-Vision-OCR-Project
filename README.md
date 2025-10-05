@@ -14,11 +14,6 @@ The project is divided into two main parts:
     *   **Image Processing:** This method uses traditional image processing techniques like thresholding, morphological operations, and contour detection to detect the digits.
     *   **Deep Learning:** This method uses a pre-trained ResNet50 model to detect the digits.
 
-## Members
-
-*   Mohammad Darmanloo - 99521262
-*   Seyed Mohammad Ali Fakhari - 99521496
-
 ## Dataset
 
 The dataset used in this project is available at the following link:
